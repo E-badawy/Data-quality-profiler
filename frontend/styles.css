@@ -65,7 +65,7 @@ body::after {
 .page {
   max-width: none;
   margin: 0;
-  padding: 48px 20px 40px;
+  padding: 48px 20px 0;
 }
 
 .app-shell {
@@ -1209,13 +1209,17 @@ h3 {
 }
 
 .site-footer {
-  margin: 24px 0 0;
-  border: 1px solid var(--border);
-  border-radius: 14px;
-  background: #0f172a;
+  width: 100%;
+  margin-top: 54px;
+  border-top: 1px solid rgba(149, 200, 238, 0.26);
+  border-right: 0;
+  border-bottom: 0;
+  border-left: 0;
+  border-radius: 0;
+  background: linear-gradient(165deg, #06233c 0%, #083154 48%, #0a3c65 100%);
   color: #cbd5e1;
-  padding: 10px 12px;
-  box-shadow: var(--shadow-soft);
+  padding: 0;
+  box-shadow: none;
   position: static;
   left: auto;
   right: auto;
@@ -1231,6 +1235,9 @@ h3 {
   display: grid;
   gap: 8px;
   grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  width: min(1680px, calc(100% - 40px));
+  margin: 0 auto;
+  padding: 26px 0 14px;
 }
 
 .footer-title {
@@ -1266,8 +1273,9 @@ h3 {
 }
 
 .footer-bottom {
-  margin-top: 8px;
-  padding-top: 6px;
+  width: min(1680px, calc(100% - 40px));
+  margin: 0 auto;
+  padding: 10px 0 14px;
   border-top: 1px solid rgba(148, 163, 184, 0.25);
   font-size: 11px;
   color: #94a3b8;
@@ -1426,7 +1434,7 @@ body.chat-collapsed .site-footer {
   }
 
   .page {
-    padding: 32px 16px 24px;
+    padding: 32px 16px 0;
   }
 
   .tabs {
@@ -1487,12 +1495,18 @@ body.chat-collapsed .site-footer {
   }
 
   .site-footer {
+    padding: 0;
     left: auto;
     right: auto;
     bottom: auto;
     width: 100%;
     transform: none;
     max-height: none;
+  }
+
+  .footer-grid,
+  .footer-bottom {
+    width: calc(100% - 20px);
   }
 
   .modal-card {
